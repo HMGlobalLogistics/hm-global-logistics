@@ -1,0 +1,8 @@
+{
+  "name": "hm-global-logistics",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
