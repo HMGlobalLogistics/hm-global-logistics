@@ -1,0 +1,52 @@
+
+backend:
+  name: turbo-github
+  turbo_site_id: 91477cc0-387e-4632-8327-6f53e3848c87
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: website
+    label: Website Content
+    files:
+      - name: main
+        label: Main Website
+        file: content/site.yml
+        fields:
+          - label: Hero Heading
+            name: hero_heading
+            widget: string
+          - label: Hero Text
+            name: hero_text
+            widget: text
+          - label: Hero Image
+            name: hero_image
+            widget: image
+          - label: About Us
+            name: about_text
+            widget: text
+          - label: Services
+            name: services
+            widget: list
+            field:
+              label: Service
+              name: service
+              widget: string
+          - label: Gallery
+            name: gallery
+            widget: list
+            fields:
+              - label: Photo
+                name: image
+                widget: image
+              - label: Description
+                name: caption
+                widget: string
+          - label: Contact Email
+            name: email
+            widget: string
+          - label: Contact Telephone
+            name: phone
+            widget: string
