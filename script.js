@@ -43,17 +43,28 @@ async function loadWebsiteContent() {
         content.about_text;
     }
 
+
+    // Update service titles and descriptions from the CMS
     if (content.services?.length) {
-      const headings = document.querySelectorAll(
-        '.service-card h3'
-      );
+      const cards = document.querySelectorAll('.service-card');
 
       content.services.forEach((service, index) => {
-        if (headings[index]) {
-          headings[index].textContent = service;
+        const card = cards[index];
+        if (!card) return;
+
+        const heading = card.querySelector('h3');
+        const description = card.querySelector('p');
+
+        if (heading) {
+          heading.textContent = service.title || '';
+        }
+
+        if (description) {
+          description.textContent = service.description || '';
         }
       });
     }
+
 
     // Display photos from the CMS gallery
     if (content.gallery?.length) {
