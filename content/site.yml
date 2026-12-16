@@ -6,6 +6,8 @@ services:
   - General Haulage
   - Transport Solutions
   - Logistics Services
-gallery: []
+gallery:
+  - image: /images/uploads/img_3142.png
+    caption: Our Haulage Fleet
 email: operations@hmgloballogistics.co.uk
 phone: "07476802339"
