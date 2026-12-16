@@ -1,1 +1,40 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0b0b;color:#f4f1e9;font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.site-header{height:88px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#090909;border-bottom:1px solid #29251c;position:relative;z-index:5}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:48px;height:48px;border:1px solid #c9a75c;color:#d7b86e;display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:21px}.brand-name{font-size:13px;letter-spacing:2px;font-weight:600;line-height:1.25}.brand-name b{color:#d7b86e;font-weight:600}.brand-name small{display:block;color:#aaa;font-size:8px;letter-spacing:1.5px;margin-top:5px}.nav{display:flex;align-items:center;gap:30px;font-size:12px;letter-spacing:.5px;color:#d2d0ca}.nav a:hover{color:#d7b86e}.nav .nav-cta{border:1px solid #b99a54;padding:12px 17px;color:#e4c77e}.menu-toggle{display:none;background:none;border:0;color:#d7b86e;font-size:26px}.hero{min-height:650px;position:relative;display:flex;align-items:center;padding:80px 10%;background:#111 url('https://images.unsplash.com/photo-1586191582151-f73872dfd183?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat}.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,4,4,.94) 0%,rgba(4,4,4,.75) 48%,rgba(4,4,4,.2) 100%)}.hero-content{position:relative;max-width:620px}.eyebrow,.section-kicker{font-size:10px;letter-spacing:3px;color:#d5b66b;font-weight:700}.hero h1{font:700 clamp(48px,7vw,82px)/1.05 'Playfair Display',serif;margin:22px 0}.hero h1 span,h2 em{color:#d5b66b;font-style:normal}.hero-copy{max-width:470px;color:#d2d0ca;font-size:16px}.hero-actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:15px 22px;font:700 11px 'DM Sans',sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.button-gold{background:#c6a65e;color:#111;border:1px solid #c6a65e}.button-gold:hover{background:#e0c47d}.button-outline{border:1px solid #c5b98f;color:#fff}.hero-bottom{position:absolute;bottom:24px;left:7%;right:7%;display:flex;justify-content:space-between;color:#c7c1b1;font-size:9px;letter-spacing:2px}.section{padding:105px 10%}.intro{background:#f0eee8;color:#171715}.intro .section-kicker,.quote .section-kicker{color:#9a7834}.intro-grid,.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;margin-top:28px}.section h2,.feature h2{font:600 clamp(38px,5vw,58px)/1.12 'Playfair Display',serif;margin:0 0 24px}.intro-grid p:not(.lead){color:#5f5c54;font-size:14px}.lead{font-size:18px;line-height:1.6}.text-link{display:inline-block;margin-top:15px;color:#806329;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}.text-link span{margin-left:8px}.services{background:#10100f}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:25px 0 48px}.section-heading p{max-width:330px;color:#aaa;font-size:14px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{min-height:260px;border:1px solid #39352b;padding:28px;position:relative;background:linear-gradient(145deg,#171715,#10100f)}.service-number{color:#8d7a50;font-size:11px;letter-spacing:2px}.service-icon{font-size:30px;color:#d2b56e;margin:24px 0 10px}.service-card h3{font:600 23px 'Playfair Display',serif;margin:0 0 10px}.service-card p,.small-note{font-size:13px;color:#aaa}.small-note{margin-top:22px}.feature{display:grid;grid-template-columns:1fr 1fr;background:#e9e6dd;color:#171715}.feature-image{min-height:560px;background:url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1400&q=85') center/cover}.feature-copy{padding:90px 12%}.feature-copy p{color:#5c5952;font-size:14px}.feature-copy ul{list-style:none;padding:0;margin:25px 0 32px}.feature-copy li{padding:9px 0;border-bottom:1px solid #d0cabe;font-size:13px}.feature-copy li:before{content:'✓';color:#9c7c3e;margin-right:12px}.quote{background:#f0eee8;color:#171715}.quote-grid{margin-top:30px}.quote .lead{color:#555;font-size:16px;max-width:390px}.contact-detail{margin-top:25px}.contact-detail span{display:block;color:#92743a;font-size:9px;letter-spacing:2px;font-weight:700}.contact-detail a{font-size:14px}.quote form{background:#fff;padding:30px;box-shadow:0 15px 45px #0000000d}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{display:block;font-size:11px;font-weight:700;color:#4d4a43;margin-bottom:16px}input,select,textarea{display:block;width:100%;margin-top:7px;padding:13px;border:1px solid #ddd9cf;background:#fbfaf7;color:#222;font:13px 'DM Sans',sans-serif;border-radius:0}input:focus,select:focus,textarea:focus{outline:1px solid #b99a54;border-color:#b99a54}.submit-button{width:100%;border:0}.form-status{font-size:13px;margin:12px 0 0}.privacy-note{font-size:10px;color:#888}.footer{padding:35px 7%;display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap;background:#080808}.footer-contact{display:flex;flex-direction:column;font-size:11px;color:#c8c2b5}.footer>p{font-size:10px;color:#777}.footer-brand .brand-mark{width:40px;height:40px}.footer-brand .brand-name{font-size:11px}@media(max-width:800px){.site-header{height:76px;padding:0 5%}.menu-toggle{display:block}.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0b0b0b;padding:20px 6%;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid #39352b}.nav.open{display:flex}.nav .nav-cta{text-align:center}.hero{min-height:600px;padding:70px 7%;background-position:60% center}.hero-bottom{left:7%;right:7%;font-size:8px}.section{padding:75px 7%}.intro-grid,.quote-grid{grid-template-columns:1fr;gap:25px}.section-heading{display:block}.service-grid{grid-template-columns:1fr}.service-card{min-height:220px}.feature{grid-template-columns:1fr}.feature-image{min-height:330px}.feature-copy{padding:65px 7%}.quote form{padding:22px}.footer{padding:30px 7%}}@media(max-width:480px){.brand-name{font-size:11px}.brand-mark{width:42px;height:42px}.hero h1{font-size:49px}.hero-bottom span:last-child{display:none}.form-row{grid-template-columns:1fr;gap:0}.hero-actions .button{width:100%}}
+
+/* HM Global Logistics photo gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  background: #111;
+  border: 1px solid rgba(198, 161, 91, 0.35);
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-item p {
+  color: #d5b477;
+  padding: 16px;
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
