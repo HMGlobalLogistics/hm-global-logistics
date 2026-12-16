@@ -27,26 +27,13 @@ collections:
           - label: About Us
             name: about_text
             widget: text
-          - label: Services
-            name: services
-            widget: list
-            field:
-              label: Service
-              name: service
-              widget: string
-          - label: Gallery
-            name: gallery
-            widget: list
-            fields:
-              - label: Photo
-                name: image
-                widget: image
-              - label: Description
-                name: caption
-                widget: string
-          - label: Contact Email
-            name: email
-            widget: string
-          - label: Contact Telephone
-            name: phone
-            widget: string
+            - label: Services
+              name: services
+              widget: list
+              fields:
+                - label: Service Title
+                  name: title
+                  widget: string
+                - label: Service Description
+                  name: description
+                  widget: text
