@@ -55,6 +55,36 @@ async function loadWebsiteContent() {
       });
     }
 
+    // Display photos from the CMS gallery
+    if (content.gallery?.length) {
+      const gallery = document.getElementById('website-gallery');
+
+      if (gallery) {
+        gallery.innerHTML = '';
+
+        content.gallery.forEach(item => {
+          if (!item.image) return;
+
+          const card = document.createElement('div');
+          card.className = 'gallery-item';
+
+          const img = document.createElement('img');
+          img.src = item.image;
+          img.alt = item.caption || 'HM Global Logistics';
+
+          card.appendChild(img);
+
+          if (item.caption) {
+            const caption = document.createElement('p');
+            caption.textContent = item.caption;
+            card.appendChild(caption);
+          }
+
+          gallery.appendChild(card);
+        });
+      }
+    }
+
     if (content.hero_image) {
       document.querySelector('.hero').style.backgroundImage =
         `url("${content.hero_image}")`;
