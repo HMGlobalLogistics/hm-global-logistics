@@ -1,13 +1,8 @@
-hero_heading: HM Global Logistics Ltd Moving Forward
-hero_text: Reliable haulage and logistics solutions across the UK.
-hero_image: /images/uploads/img_3142.png
-about_text: HM Global Logistics Ltd provides professional haulage and logistics services.
+
 services:
-  - General Haulage
-  - Transport Solutions
-  - Logistics Services
-gallery:
-  - image: /images/uploads/img_3142.png
-    caption: Our Haulage Fleet
-email: operations@hmgloballogistics.co.uk
-phone: "07476802339"
+  - title: General Haulage
+    description: Reliable movement of goods for commercial customers, planned around your collection and delivery requirements.
+  - title: Transport Solutions
+    description: Practical transport support to help businesses keep stock, materials and operations moving.
+  - title: Dedicated Solutions
+    description: Responsive transport solutions for individual jobs and ongoing business requirements.
